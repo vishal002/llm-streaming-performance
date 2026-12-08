@@ -1,6 +1,8 @@
 # llm-streaming-performance
  
 **Live demo:** [vishal002.github.io/llm-streaming-performance](https://vishal002.github.io/llm-streaming-performance/)
+
+![Before vs after: FPS and typing while streaming a methane report](demo2%20(1).gif)
  
 Smooth LLM streaming in React: a before/after demo cutting re-renders with ref buffering and render isolation.
  
